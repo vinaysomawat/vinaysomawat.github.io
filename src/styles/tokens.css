@@ -1,93 +1,93 @@
-/* Design tokens — single source of truth for color, type, space, motion. */
+/* Design tokens — single source of truth for color, type, space, motion.
+   Light, warm "editorial" theme is the default: warm off-white canvas, near-black ink,
+   Inter at heavy weights, a cyan accent and a mustard highlighter. Dark is a toggled alternative. */
 :root,
-[data-theme="dark"] {
-  --color-bg: #050816;
-  --color-bg-secondary: #0b1023;
-  --color-surface: rgba(255, 255, 255, 0.04);
-  --color-surface-hover: rgba(255, 255, 255, 0.07);
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-strong: rgba(255, 255, 255, 0.16);
+[data-theme="light"] {
+  --color-bg: #faf6f3;
+  --color-bg-secondary: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-hover: #ffffff;
+  --color-surface-muted: #f5f0ec;
+  --color-border: #e7e5e4;
+  --color-border-strong: #d6d3d1;
 
-  --color-text: #f4f6fb;
-  --color-text-secondary: rgba(244, 246, 251, 0.68);
-  --color-text-muted: rgba(244, 246, 251, 0.44);
+  --color-text: #1c1c18;
+  --color-text-secondary: #78716c;
+  --color-text-muted: #a8a29e;
 
-  --color-accent: #4f8cff;
-  --color-accent-purple: #7b61ff;
-  --color-accent-cyan: #00d4ff;
-  --color-success: #3ddc97;
+  --color-ink: #1c1c18;
+  --color-ink-contrast: #ffffff;
 
-  --shadow-color: 220 60% 2%;
-  --shadow-sm: 0 1px 2px hsl(var(--shadow-color) / 0.4);
-  --shadow-md: 0 8px 24px -8px hsl(var(--shadow-color) / 0.55);
-  --shadow-lg: 0 24px 48px -12px hsl(var(--shadow-color) / 0.65);
-  --shadow-glow: 0 0 32px -4px rgba(79, 140, 255, 0.35);
+  --color-accent: #38c5f3;
+  --color-accent-soft: #e6f7fd;
+  --color-accent-ink: #0e9ccb;
+  --color-highlight: #eab91f;
+  --color-highlight-ink: #1c1c18;
+  --color-terracotta: #c8704f;
+  --color-success: #16a34a;
 
-  --scrim: rgba(2, 4, 12, 0.6);
+  --color-nav-bg: rgba(250, 246, 243, 0.85);
+
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+
+  --scrim: rgba(28, 28, 24, 0.4);
 }
 
-[data-theme="light"] {
-  --color-bg: #f6f8fc;
-  --color-bg-secondary: #ffffff;
-  --color-surface: rgba(11, 16, 35, 0.035);
-  --color-surface-hover: rgba(11, 16, 35, 0.06);
-  --color-border: rgba(11, 16, 35, 0.08);
-  --color-border-strong: rgba(11, 16, 35, 0.16);
+[data-theme="dark"] {
+  --color-bg: #1c1c18;
+  --color-bg-secondary: #232320;
+  --color-surface: #262622;
+  --color-surface-hover: #2c2c28;
+  --color-surface-muted: #232320;
+  --color-border: #34342f;
+  --color-border-strong: #44443e;
 
-  --color-text: #0b1023;
-  --color-text-secondary: rgba(11, 16, 35, 0.68);
-  --color-text-muted: rgba(11, 16, 35, 0.48);
+  --color-text: #f5f3f0;
+  --color-text-secondary: #a8a29e;
+  --color-text-muted: #78716c;
 
-  --color-accent: #3d6fe0;
-  --color-accent-purple: #6a4ee0;
-  --color-accent-cyan: #0098b8;
-  --color-success: #1f9e6f;
+  --color-ink: #f5f3f0;
+  --color-ink-contrast: #1c1c18;
 
-  --shadow-color: 220 40% 60%;
-  --shadow-sm: 0 1px 2px hsl(var(--shadow-color) / 0.12);
-  --shadow-md: 0 8px 24px -8px hsl(var(--shadow-color) / 0.2);
-  --shadow-lg: 0 24px 48px -12px hsl(var(--shadow-color) / 0.25);
-  --shadow-glow: 0 0 32px -4px rgba(61, 111, 224, 0.25);
+  --color-accent: #38c5f3;
+  --color-accent-soft: rgba(56, 197, 243, 0.12);
+  --color-accent-ink: #38c5f3;
+  --color-highlight: #eab91f;
+  --color-highlight-ink: #1c1c18;
+  --color-terracotta: #c8704f;
+  --color-success: #4ade80;
 
-  --scrim: rgba(11, 16, 35, 0.4);
+  --color-nav-bg: rgba(28, 28, 24, 0.85);
+
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.45);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+
+  --scrim: rgba(0, 0, 0, 0.6);
 }
 
 :root {
-  --gradient-primary: linear-gradient(
-    135deg,
-    var(--color-accent),
-    var(--color-accent-purple)
-  );
-  --gradient-cyan: linear-gradient(
-    135deg,
-    var(--color-accent-cyan),
-    var(--color-accent)
-  );
-  --gradient-mesh: radial-gradient(
-      40% 40% at 20% 20%,
-      rgba(79, 140, 255, 0.35),
-      transparent 70%
-    ),
-    radial-gradient(35% 35% at 80% 15%, rgba(123, 97, 255, 0.3), transparent 70%),
-    radial-gradient(45% 45% at 50% 90%, rgba(0, 212, 255, 0.18), transparent 70%);
-
-  /* Type */
-  --font-display: "Sora", "Inter", system-ui, sans-serif;
+  /* Type — Inter everywhere; headings go heavy (900) with tight tracking */
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
 
-  --text-xs: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);
-  --text-sm: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
-  --text-base: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
-  --text-lg: clamp(1.125rem, 1.08rem + 0.2vw, 1.25rem);
-  --text-xl: clamp(1.375rem, 1.3rem + 0.35vw, 1.625rem);
-  --text-2xl: clamp(1.75rem, 1.6rem + 0.7vw, 2.25rem);
-  --text-3xl: clamp(2.25rem, 1.95rem + 1.4vw, 3.25rem);
-  --text-hero: clamp(2.75rem, 2.1rem + 3vw, 5.25rem);
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.5rem, 1.35rem + 0.6vw, 1.875rem);
+  --text-3xl: clamp(2.125rem, 1.6rem + 2vw, 3rem);
+  --text-hero: clamp(2.75rem, 1.9rem + 3.6vw, 4.5rem);
 
-  --leading-tight: 1.1;
-  --leading-snug: 1.3;
-  --leading-normal: 1.6;
-  --leading-relaxed: 1.75;
+  --leading-tight: 1.05;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
 
   /* Space (4px base) */
   --space-1: 0.25rem;
@@ -102,22 +102,23 @@
   --space-10: 8rem;
 
   /* Radius */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-xl: 32px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
   --radius-full: 999px;
 
   /* Motion */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   --duration-fast: 150ms;
-  --duration-base: 300ms;
+  --duration-base: 250ms;
   --duration-slow: 600ms;
 
   /* Layout */
-  --container-width: 1180px;
-  --nav-height: 76px;
+  --container-width: 1280px;
+  --nav-height: 72px;
 
   /* Z-index scale */
   --z-nav: 100;

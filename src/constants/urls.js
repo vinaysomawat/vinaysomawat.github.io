@@ -4,7 +4,7 @@ const mediumUsername = "vinaysomawat";
 const createMediumURL = (username) => `https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@${username}`;
 const createGitConnectedURL = (username) => `https://gitconnected.com/v1/portfolio/${username}`;
 const gitRepos = (username) => `https://pinned.berrysauce.dev/get/${username}`;
-const gitContributionGraph = (username) => `https://ghchart.rshah.org/4F8CFF/${username}`;
+const gitContributionGraph = (username) => `https://ghchart.rshah.org/38C5F3/${username}`;
 
 export const URLs = {
   medium: createMediumURL(mediumUsername),
@@ -29,3 +29,7 @@ const REVERSED_B64_ACCESS_KEY = "ygTNxgjYyQTZ5ADZtQTNmJWL1EWM00iN0YDNtUmZidTZkRD
 export const WEB3FORMS_ACCESS_KEY = atob(REVERSED_B64_ACCESS_KEY.split("").reverse().join(""));
 
 export const RESUME_URL = "./assets/resume.pdf";
+
+// Optional portrait for the nav avatar + hero. Leave empty to show the monogram / profile card;
+// drop a photo into assets/ (e.g. "./assets/profile.jpg") and set it here to use a real portrait.
+export const PROFILE_PHOTO = "";

@@ -4,13 +4,14 @@
     <meta charset="utf-8" />
     <title>Vinay Somawat — Senior Frontend Engineer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf6f3" />
     <meta
       name="description"
-      content="Vinay Somawat — Senior Frontend Engineer specializing in Angular, React, TypeScript, Nx monorepos, and microfrontend architecture."
+      content="Vinay Somawat — Senior Frontend Engineer building TypeScript products in React, Next.js and Angular, and shipping production AI (RAG, LLM-powered CI)."
     />
     <meta
       name="keywords"
-      content="vinay somawat,frontend engineer,angular,react,typescript,rxjs,ngrx,nx,microfrontends,module federation"
+      content="vinay somawat,senior frontend engineer,react,next.js,angular,typescript,rxjs,ngrx,micro-frontends,design systems,rag,claude api,openai"
     />
     <meta name="author" content="Vinay Somawat" />
     <meta name="robots" content="index, follow" />
@@ -21,7 +22,7 @@
     <meta property="og:title" content="Vinay Somawat — Senior Frontend Engineer" />
     <meta
       property="og:description"
-      content="Senior Frontend Engineer specializing in Angular, React, TypeScript, Nx monorepos, and microfrontend architecture."
+      content="Senior Frontend Engineer building TypeScript products in React, Next.js and Angular, and shipping production AI."
     />
     <meta property="og:url" content="https://vinaysomawat.github.io/" />
     <meta property="og:image" content="https://vinaysomawat.github.io/logo.png" />
@@ -32,7 +33,7 @@
     <meta name="twitter:title" content="Vinay Somawat — Senior Frontend Engineer" />
     <meta
       name="twitter:description"
-      content="Senior Frontend Engineer specializing in Angular, React, TypeScript, Nx monorepos, and microfrontend architecture."
+      content="Senior Frontend Engineer building TypeScript products in React, Next.js and Angular, and shipping production AI."
     />
     <meta name="twitter:image" content="https://vinaysomawat.github.io/logo.png" />
 
@@ -52,12 +53,14 @@
       }
     </script>
 
-    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./logo.png" />
+    <link rel="apple-touch-icon" href="./logo.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <link
@@ -68,7 +71,7 @@
     <script>
       (function () {
         var stored = localStorage.getItem("portfolio-theme");
-        document.documentElement.dataset.theme = stored === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = stored === "dark" ? "dark" : "light";
       })();
     </script>
 
@@ -103,7 +106,7 @@
 
     <button
       type="button"
-      class="back-to-top no-print magnetic ripple"
+      class="back-to-top no-print ripple"
       id="backToTop"
       aria-label="Back to top"
     >
@@ -117,17 +120,17 @@
 
       <section id="about" data-section="about" class="section" aria-labelledby="about-title"></section>
 
-      <section id="experience" data-section="experience" class="section" aria-labelledby="experience-title"></section>
+      <section id="experience" data-section="experience" class="section section-white" aria-labelledby="experience-title"></section>
 
       <section id="skills" data-section="skills" class="section" aria-labelledby="skills-title"></section>
 
-      <section id="projects" data-section="projects" class="section" aria-labelledby="projects-title"></section>
+      <section id="projects" data-section="projects" class="section section-dark" aria-labelledby="projects-title"></section>
 
-      <section id="github" data-section="github" class="section" aria-labelledby="github-title"></section>
+      <section id="github" data-section="github" class="section section-white" aria-labelledby="github-title"></section>
 
       <section id="blog" data-section="blog" class="section" aria-labelledby="blog-title"></section>
 
-      <section id="adventures" data-section="adventures" class="section" aria-labelledby="adventures-title"></section>
+      <section id="adventures" data-section="adventures" class="section section-compact" aria-labelledby="adventures-title"></section>
 
       <section id="contact" data-section="contact" class="section" aria-labelledby="contact-title"></section>
 

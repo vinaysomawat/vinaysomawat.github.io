@@ -133,7 +133,7 @@
   opacity: 0;
   transition: opacity var(--duration-base) var(--ease-out-expo),
     transform var(--duration-base) var(--ease-spring);
-  color: var(--color-accent-cyan);
+  color: var(--color-accent);
   font-size: var(--text-sm);
   font-weight: 500;
   white-space: nowrap;

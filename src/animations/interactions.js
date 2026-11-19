@@ -91,9 +91,8 @@ function initRipple() {
 
 /** Wire up all micro-interactions once. Uses event delegation so it works for content mounted later. */
 export function initInteractions() {
+  // The editorial design is deliberately calm: no magnetic pull, 3D tilt, or cursor glow.
+  // Those helpers are kept above in case a future section wants them.
   initRipple();
   if (prefersReducedMotion() || !isFinePointer()) return;
-  initMagnetic();
-  initTilt();
-  initCursorGlow();
 }

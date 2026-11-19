@@ -2,7 +2,7 @@ const STORAGE_KEY = "portfolio-theme";
 
 function getInitialTheme() {
   const stored = localStorage.getItem(STORAGE_KEY);
-  return stored === "light" ? "light" : "dark";
+  return stored === "dark" ? "dark" : "light";
 }
 
 function applyToggleIcon(theme) {

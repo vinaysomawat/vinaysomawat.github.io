@@ -10,13 +10,13 @@
 }
 
 html {
-  color-scheme: dark;
+  color-scheme: light;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
 
-[data-theme="light"] {
-  color-scheme: light;
+[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -40,6 +40,8 @@ body {
   font-size: var(--text-base);
   line-height: var(--leading-normal);
   min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   transition: background var(--duration-base) var(--ease-out-expo),
     color var(--duration-base) var(--ease-out-expo);
@@ -51,7 +53,8 @@ h3,
 h4 {
   font-family: var(--font-display);
   line-height: var(--leading-tight);
-  font-weight: 600;
+  font-weight: 900;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
@@ -90,8 +93,8 @@ ol {
 }
 
 ::selection {
-  background: var(--color-accent);
-  color: #050816;
+  background: var(--color-highlight);
+  color: var(--color-highlight-ink);
 }
 
 /* Scrollbar */
@@ -136,8 +139,8 @@ html {
   top: -100%;
   left: var(--space-4);
   z-index: var(--z-toast);
-  background: var(--color-accent);
-  color: #050816;
+  background: var(--color-ink);
+  color: var(--color-ink-contrast);
   padding: var(--space-3) var(--space-5);
   border-radius: var(--radius-sm);
   font-weight: 600;

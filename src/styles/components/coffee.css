@@ -1,39 +1,26 @@
-.coffee-card {
-  padding: var(--space-7) var(--space-6);
+#coffee {
+  padding-block: var(--space-10);
+}
+
+.coffee-inner .section-heading {
+  margin-bottom: var(--space-6);
+  max-width: 840px;
+}
+
+.coffee-actions {
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: center;
   gap: var(--space-4);
 }
 
-.coffee-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 56px;
-  height: 56px;
-  border-radius: var(--radius-md);
-  background: var(--gradient-primary);
-  color: #fff;
-  font-size: 1.4rem;
+.coffee-note {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
 }
 
-.coffee-copy {
-  max-width: 520px;
-}
-
-.coffee-title {
-  font-size: var(--text-2xl);
-  letter-spacing: -0.02em;
-}
-
-.coffee-subtitle {
-  margin-top: var(--space-3);
-  color: var(--color-text-secondary);
-  line-height: var(--leading-relaxed);
-}
-
-.coffee-btn {
-  margin-top: var(--space-2);
+@media (max-width: 720px) {
+  #coffee {
+    padding-block: var(--space-8);
+  }
 }

@@ -10,17 +10,15 @@ const tagsTemplate = (tags) => html`
 
 const timelineEntry = (item, index) => html`
   <article class="timeline-entry" data-reveal style="--reveal-index: ${index % 6}">
-    <div class="timeline-marker">
-      <span class="timeline-dot glass">
-        <i class="fa-solid fa-${item.icon}" aria-hidden="true"></i>
-      </span>
+    <div class="timeline-meta">
+      ${item.logo
+        ? html`<span class="logo-tile"><img src="${item.logo}" alt="${item.title} logo" width="44" height="44" loading="lazy" /></span>`
+        : html`<span class="icon-tile"><i class="fa-solid fa-${item.icon}" aria-hidden="true"></i></span>`}
+      <span class="timeline-duration">${item.duration}</span>
     </div>
-    <div class="timeline-card glass glass-interactive glow-card">
-      <div class="timeline-card-head">
-        <h3>${item.title}</h3>
-        <span class="timeline-duration">${item.duration}</span>
-      </div>
-      <p class="timeline-subtitle">${item.subtitle}</p>
+    <div class="timeline-body">
+      <p class="kicker">${item.subtitle}</p>
+      <h3 class="timeline-title">${item.title}</h3>
       ${item.details.length
         ? html`<ul class="timeline-details">
             ${item.details.map((detail) => html`<li>${detail}</li>`)}
@@ -38,11 +36,11 @@ const experienceTemplate = () => {
       <div class="section-heading">
         <p class="section-eyebrow" data-reveal>Career</p>
         <h2 class="section-title" id="experience-title" data-reveal>
-          Work <span class="gradient-text">Experience</span>
+          Six years of shipping frontends at scale.
         </h2>
         <p class="section-subtitle" data-reveal>
-          Six years of shipping frontend systems that stayed fast, stable, and
-          maintainable as usage scaled.
+          TypeScript products across fintech, logistics and healthtech — and the
+          production AI built on top of them.
         </p>
       </div>
       <div class="timeline">

@@ -129,6 +129,9 @@ function addExperience(item = {}) {
     <input type="text" placeholder="Icon" name="exp_icon" value="${escapeAttribute(
       item.icon
     )}">
+    <input type="text" placeholder="Logo path (optional, e.g. ./assets/logos/acme.png)" name="exp_logo" value="${escapeAttribute(
+      item.logo
+    )}">
   `;
   fields.experience.appendChild(section);
 }
@@ -154,6 +157,9 @@ function addEducation(item = {}) {
     )}</select>
     <input type="text" placeholder="Icon" name="edu_icon" value="${escapeAttribute(
       item.icon
+    )}">
+    <input type="text" placeholder="Logo path (optional, e.g. ./assets/logos/acme.png)" name="edu_logo" value="${escapeAttribute(
+      item.logo
     )}">
   `;
   fields.education.appendChild(section);
@@ -206,6 +212,9 @@ function addAdventureItem(groupSection, item = {}) {
     <input type="text" placeholder="Level (optional)" name="adventure_item_level" value="${escapeAttribute(
       item.level
     )}">
+    <input type="text" placeholder="Map coordinates (optional, lat, lng)" name="adventure_item_coords" value="${escapeAttribute(
+      (item.coords || []).join(", ")
+    )}">
   `;
   container.appendChild(section);
 }
@@ -253,6 +262,7 @@ function collectExperience(section) {
     details: commaList(getValue(section, "exp_details")),
     tags: getSelectedValues(section, "exp_tags"),
     icon: getValue(section, "exp_icon"),
+    ...(getValue(section, "exp_logo") ? { logo: getValue(section, "exp_logo") } : {}),
   };
 }
 
@@ -264,6 +274,7 @@ function collectEducation(section) {
     details: commaList(getValue(section, "edu_details")),
     tags: getSelectedValues(section, "edu_tags"),
     icon: getValue(section, "edu_icon"),
+    ...(getValue(section, "edu_logo") ? { logo: getValue(section, "edu_logo") } : {}),
   };
 }
 
@@ -277,6 +288,10 @@ function collectAdventureItem(section) {
   const level = getValue(section, "adventure_item_level");
   if (duration) item.duration = duration;
   if (level) item.level = level;
+  const coords = getValue(section, "adventure_item_coords")
+    .split(",")
+    .map((part) => Number.parseFloat(part.trim()));
+  if (coords.length === 2 && coords.every(Number.isFinite)) item.coords = coords;
   return item;
 }
 

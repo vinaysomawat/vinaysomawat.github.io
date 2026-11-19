@@ -2,29 +2,29 @@ import { html } from "https://unpkg.com/lit-html?module";
 import { mount } from "../utils/dom.js";
 import { URLs } from "../constants/urls.js";
 
+// Centered call-to-action band (the "newsletter" block on the reference design).
 const coffeeTemplate = () => html`
   <div class="container coffee-inner">
-    <div class="coffee-card glass glow-card" data-reveal>
-      <span class="coffee-icon">
-        <i class="fa-solid fa-mug-saucer" aria-hidden="true"></i>
-      </span>
-      <div class="coffee-copy">
-        <h2 class="coffee-title" id="coffee-title">Enjoying the site?</h2>
-        <p class="coffee-subtitle">
-          If something here helped you out, saved you time, or you just liked poking around,
-          consider buying me a coffee. It keeps me caffeinated for the next project.
-        </p>
-      </div>
+    <div class="section-heading section-heading-center">
+      <p class="section-eyebrow" data-reveal>Support</p>
+      <h2 class="section-title" id="coffee-title" data-reveal>Enjoying the site? Buy me a coffee.</h2>
+      <p class="section-subtitle" data-reveal>
+        If something here helped you out, saved you time, or you just liked poking around —
+        it keeps me caffeinated for the next project.
+      </p>
+    </div>
+    <div class="coffee-actions" data-reveal>
       <a
         href="${URLs.buyMeACoffee}"
         target="_blank"
         rel="noopener noreferrer"
-        class="btn btn-primary magnetic ripple coffee-btn"
+        class="btn btn-dark ripple"
         aria-label="Buy me a coffee"
       >
         <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
         Buy me a coffee
       </a>
+      <p class="coffee-note">Thank you — it genuinely helps.</p>
     </div>
   </div>
 `;

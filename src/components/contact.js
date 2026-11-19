@@ -9,12 +9,12 @@ const contactLink = (item) => html`
       href="${item.link}"
       target="_blank"
       rel="noopener noreferrer"
-      class="contact-link glass glass-interactive magnetic ripple"
+      class="contact-link"
       aria-label="${item.label}"
     >
       <span class="contact-link-icon"><i class="${item.icon}" aria-hidden="true"></i></span>
       <span class="contact-link-label">${item.label}</span>
-      <i class="fa-solid fa-arrow-up-right-from-square contact-link-go" aria-hidden="true"></i>
+      <span class="contact-link-go" aria-hidden="true">→</span>
     </a>
   </li>
 `;
@@ -24,7 +24,7 @@ const contactTemplate = () => html`
     <div class="contact-copy">
       <p class="section-eyebrow" data-reveal>Contact</p>
       <h2 class="section-title" id="contact-title" data-reveal>
-        Let's build something <span class="gradient-text">worth shipping</span>.
+        Let's build something <span class="highlight">worth shipping</span>.
       </h2>
       <p class="section-subtitle" data-reveal>
         Pick the channel that fits best — tech discussions, collaborations,
@@ -35,7 +35,7 @@ const contactTemplate = () => html`
       </ul>
     </div>
 
-    <form class="contact-form glass" id="contactForm" data-reveal novalidate>
+    <form class="contact-form card" id="contactForm" data-reveal novalidate>
       <div class="form-field">
         <label for="contactName">Name</label>
         <input type="text" id="contactName" name="name" autocomplete="name" required />
@@ -56,8 +56,8 @@ const contactTemplate = () => html`
         <textarea id="contactMessage" name="message" rows="4" required></textarea>
         <p class="form-error" id="contactMessageError" role="alert"></p>
       </div>
-      <button type="submit" class="btn btn-primary magnetic ripple form-submit" id="contactSubmit">
-        <span class="form-submit-label">Send Message</span>
+      <button type="submit" class="btn btn-dark ripple form-submit" id="contactSubmit">
+        <span class="form-submit-label">Send message <span aria-hidden="true">→</span></span>
         <i class="fa-solid fa-spinner form-spinner" aria-hidden="true"></i>
       </button>
       <p class="form-status" id="formStatus" aria-live="polite"></p>

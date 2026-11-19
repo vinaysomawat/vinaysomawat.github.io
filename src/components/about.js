@@ -16,15 +16,15 @@ function buildStats() {
   const years = yearsOfExperience();
   return [
     { value: years ? `${years}+` : "5+", label: "Years of experience" },
-    { value: `${experience.length}`, label: "Companies shipped at scale" },
-    { value: "300K+", label: "Sellers served by shipped modules" },
-    { value: "35%", label: "Fewer UI bugs after design system rollout" },
+    { value: "300K+", label: "Sellers on platforms I've built for" },
+    { value: "15K", label: "Staff using the RAG assistant I shipped" },
+    { value: "80%", label: "Faster releases via an LLM-powered CI pipeline" },
   ];
 }
 
-const statCard = (stat) => html`
-  <div class="about-stat glass glass-interactive" data-reveal>
-    <p class="about-stat-value gradient-text">${stat.value}</p>
+const statCard = (stat, index) => html`
+  <div class="about-stat card" data-reveal style="--reveal-index: ${index}">
+    <p class="about-stat-value">${stat.value}</p>
     <p class="about-stat-label">${stat.label}</p>
   </div>
 `;
@@ -42,7 +42,7 @@ const aboutTemplate = () => html`
     </div>
 
     <div class="about-stats">
-      ${buildStats().map((stat) => statCard(stat))}
+      ${buildStats().map((stat, i) => statCard(stat, i))}
     </div>
   </div>
 `;
